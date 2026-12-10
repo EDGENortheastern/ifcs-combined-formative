@@ -18,3 +18,7 @@ Table 1 below summarises functional requirements.
 **Table 1. Functional requirements**
 
 
+## User Guide
+
+
+![how to](pic.png)
